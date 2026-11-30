@@ -20,7 +20,7 @@ const projects = [
     description: 'Proyecto de servicios tecnológicos y desarrollo web.',
     technologies: ['HTML', 'CSS', 'JavaScript'],
     image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900',
-    url: 'https://github.com/',
+    url: 'https://github.com/angeeel1234/ProFolio',
   },
   {
   id: '2',
@@ -33,7 +33,7 @@ const projects = [
     'Acondicionamiento físico'
   ],
   image: 'https://images.unsplash.com/photo-1555597673-b21d5c935865?w=900',
-  url: 'https://github.com/',
+  url: 'https://github.com/angeeel1234/ProFolio',
 },
   {
     id: '4',
@@ -41,7 +41,7 @@ const projects = [
     description: 'Aplicación desarrollada durante el curso de desarrollo móvil.',
     technologies: ['React Native', 'TypeScript'],
     image: 'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900',
-    url: 'https://github.com/',
+    url: 'https://github.com/angeeel1234/ProFolio',
   },
 ];
 
